@@ -1,9 +1,11 @@
-import React from 'react'
+import { useNavigate } from "react-router";
 
 const Cards = (props) => {
-    console.log(props);
+    const navigate = useNavigate();
     return (
-            <div className="parent">
+            <div className="parent" onClick={()=>{
+                navigate(`/home/${props.idx}`)
+            }}>
                 <div className="top">
                     <img src={props.logo} alt="" />
                     <button>Save</button>
